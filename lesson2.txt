@@ -1,0 +1,11 @@
+1.
+
+- git init: Khởi tạo thư mục được quản lý bới git
+- git add <tên_file>: Thêm file vào vùng STG
+- git add .: Đưa toàn bộ file vào vùng working directory về vùng STG
+- git commit -m"<message>": Tạo 1 commit mới với nội dung message
+
+2. 
+- working directory: file2, file3
+- STG: rỗng
+- repository: file1
